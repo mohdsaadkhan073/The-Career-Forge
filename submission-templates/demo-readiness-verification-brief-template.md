@@ -1,6 +1,6 @@
 # Demo Readiness Verification Brief
 
-Student:
+Student: 
 
 Assigned incident:
 
