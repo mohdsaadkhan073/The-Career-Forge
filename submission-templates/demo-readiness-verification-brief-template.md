@@ -4,7 +4,7 @@ Student: Mohd Saad Khan
 
 Assigned incident: D3-A
 
-GitHub branch:
+GitHub branch: Day-3
 
 ## 1. Readiness Decision
 
