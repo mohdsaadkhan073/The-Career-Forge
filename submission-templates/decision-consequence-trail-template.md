@@ -1,8 +1,8 @@
 # Decision Consequence Trail
 
-Student:
+Student: Mohd Saad Khan
 
-LaunchRoom report file/link:
+LaunchRoom report file/link: [../Day-6 LaunchRoom Report.pdf](<../Day-6 LaunchRoom Report.pdf>)
 
 Day 6 is decision-dependent. Use this artifact to show what you chose and what happened because of those choices.
 
